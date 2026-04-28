@@ -1,0 +1,17 @@
+{
+  "name": "portfolio-with-ai",
+  "owner": {
+    "name": "Rupa Chaturvedi",
+    "url": "https://hcaiinstitute.com"
+  },
+  "plugins": [
+    {
+      "name": "portfolio-with-ai",
+      "source": {
+        "type": "directory",
+        "path": "."
+      },
+      "description": "Two skills and two slash commands for the HCAI Build and Deploy your portfolio with AI workshop. /positioning develops the portfolio positioning brief from a designer's LinkedIn, resume, and existing portfolio. /creative-direction develops the visual and structural brief through articulation, inspiration links, or a design system upload."
+    }
+  ]
+}
