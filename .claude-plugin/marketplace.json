@@ -11,7 +11,7 @@
         "type": "directory",
         "path": "."
       },
-      "description": "Two skills and two slash commands for the HCAI Build and Deploy your portfolio with AI workshop. /positioning develops the portfolio positioning brief from a designer's LinkedIn, resume, and existing portfolio. /creative-direction develops the visual and structural brief through articulation, inspiration links, or a design system upload."
+      "description": "Three skills and three slash commands for the HCAI Build and Deploy your portfolio with AI workshop. /positioning develops the portfolio positioning brief from a designer's LinkedIn, resume, and existing portfolio. /case-study turns rough notes on one project into a structured case study. /creative-direction develops the visual and structural brief through articulation, inspiration links, or a design system upload."
     }
   ]
 }

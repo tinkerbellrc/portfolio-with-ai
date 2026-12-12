@@ -1,6 +1,6 @@
 # Portfolio with AI
 
-Two slash commands and two skills for the HCAI workshop **Build and Deploy your portfolio with AI**, taught by Rupa Chaturvedi at [Human Centered AI Institute](https://hcaiinstitute.com).
+Three slash commands and three skills for the HCAI workshop **Build and Deploy your portfolio with AI**, taught by Rupa Chaturvedi at [Human Centered AI Institute](https://hcaiinstitute.com).
 
 ## Install in Claude Code
 
@@ -13,7 +13,7 @@ Open Claude Code in your project folder and run these two commands:
 
 (Replace `hcaiinstitute` with the actual GitHub username Rupa shares in the workshop if it is different.)
 
-That installs the plugin and gives you two new slash commands.
+That installs the plugin and gives you three new slash commands.
 
 ## How to use
 
@@ -22,6 +22,12 @@ That installs the plugin and gives you two new slash commands.
 Develops your portfolio positioning. The skill reads your LinkedIn, resume, and existing portfolio, then produces a tagline, sub-tagline, and structured bullets covering your strengths, specialty, what to highlight, and what kind of role you want next.
 
 Run this first. The output (`positioning-brief.md`) is the foundation for everything that follows.
+
+### `/case-study`
+
+Turns your rough notes on one project into a structured case study. The skill reads your `positioning-brief.md`, picks the right lens for the kind of designer you are, and writes a title, a one-line summary, four sections, the outcome, and a list of gaps to fill. It never invents numbers.
+
+Run it once per project. Each case study is saved as its own file in a `case-studies` folder.
 
 ### `/creative-direction`
 

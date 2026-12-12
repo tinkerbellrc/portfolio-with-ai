@@ -1,11 +1,18 @@
 {
   "name": "portfolio-with-ai",
-  "version": "0.1.0",
-  "description": "Two skills and two slash commands for the HCAI 'Build and Deploy your portfolio with AI' workshop. Run /positioning to develop your portfolio positioning, and /creative-direction to develop the visual and structural brief for your site.",
+  "version": "0.2.0",
+  "description": "Three skills and three slash commands for the HCAI 'Build and Deploy your portfolio with AI' workshop. Run /positioning to develop your portfolio positioning, /case-study to turn each project into a structured case study, and /creative-direction to develop the visual and structural brief for your site.",
   "author": {
     "name": "Rupa Chaturvedi",
     "email": "rupa@hcaiinstitute.com"
   },
   "homepage": "https://hcaiinstitute.com",
-  "keywords": ["portfolio", "design", "positioning", "creative-direction", "hcai"]
+  "keywords": [
+    "portfolio",
+    "design",
+    "positioning",
+    "case-study",
+    "creative-direction",
+    "hcai"
+  ]
 }
