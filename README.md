@@ -7,11 +7,10 @@ Three slash commands and three skills for the HCAI workshop **Build and Deploy y
 Open Claude Code in your project folder and run these two commands:
 
 ```
-/plugin marketplace add hcaiinstitute/portfolio-with-ai
+/plugin marketplace add tinkerbellrc/portfolio-with-ai
 /plugin install portfolio-with-ai@portfolio-with-ai
 ```
 
-(Replace `hcaiinstitute` with the actual GitHub username Rupa shares in the workshop if it is different.)
 
 That installs the plugin and gives you three new slash commands.
 
